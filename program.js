@@ -13,7 +13,7 @@ async function main()
         try
         { input = fs.readFileSync("input.html", 'utf8'); }
         catch(error)
-        { console.log("Please provide your Cardkingdom cart as an html file inside this folder (Ctrl + S inside your web browser or right click + Save As)"); }
+        { return console.log("Please provide your Cardkingdom cart as an html file inside this folder (Ctrl + S inside your web browser or right click + Save As)"); }
     }
 
 
